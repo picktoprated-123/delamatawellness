@@ -1,0 +1,265 @@
+{
+  "pages": {
+    "home": {
+      "seo": {
+        "title": "Delamata Wellness | Heal. Grow. Thrive.",
+        "description": "Premium therapy, coaching, and immigration evaluations in Florida."
+      },
+      "hero": {
+        "tag": "Therapist • Evaluator • Coach",
+        "headline": "Delamata Wellness",
+        "subheadline": "Heal. Grow. Thrive. Compassionate, trauma-informed support.",
+        "image": "/laptop-dog.jpg",
+        "evalLinkText": "Immigration Evaluations",
+        "evalLinkUrl": "/evaluations",
+        "therapyLinkText": "Psychotherapy",
+        "therapyLinkUrl": "/therapy"
+      },
+      "quote": "You don't have to become someone new. You just have to remember who you are beneath the pain, the patterns, and the past.",
+      "features": [
+        {
+          "title": "Immigration Evaluations",
+          "description": "Specialized psychological evaluations for legal processes."
+        },
+        {
+          "title": "Therapy",
+          "description": "Compassionate, trauma-informed therapy to help you heal deeply."
+        },
+        {
+          "title": "Coaching",
+          "description": "Transformative coaching experience for women ready to create a life aligned with who they truly are."
+        }
+      ],
+      "cta": {
+        "headline": "Ready to begin your consultation?",
+        "buttonText": "Connect on WhatsApp",
+        "buttonUrl": "https://wa.me/3055550123"
+      },
+      "testimonials": [
+        {
+          "name": "M.R.",
+          "service": "Immigration Evaluation",
+          "text": "The psychological evaluation provided for my VAWA case was handled with extreme care and professionalism. The report was thorough and instrumental in my legal process."
+        },
+        {
+          "name": "L.G.",
+          "service": "Therapy",
+          "text": "Mayte creates a space where you feel truly seen and understood. Her guidance has helped me heal in ways I never thought possible."
+        },
+        {
+          "name": "S.W.",
+          "service": "Hardship Waiver Evaluation",
+          "text": "The depth of understanding of our family's unique cultural situation was clear from the start. The clinical precision of the evaluation exceeded our attorney's expectations."
+        }
+      ]
+    },
+    "evaluations": {
+      "seo": {
+        "title": "Immigration Evaluations FL | Expert Psychological Reports",
+        "description": "Attorney-focused psychological evaluations for hardship, VAWA, and asylum cases in Florida."
+      },
+      "hero": {
+        "tag": "Expert Clinical Assessments",
+        "headline": "Immigration Psychological Evaluations",
+        "subheadline": "Highly credible, attorney-focused assessments for Florida legal proceedings.",
+        "image": "/desk-sign.jpg"
+      },
+      "mainText": "In the context of immigration law, a detailed and professional psychological evaluation can be the deciding factor in a case. My evaluations are designed to meet the high standards of U.S. Citizenship and Immigration Services (USCIS).",
+      "servicesTitle": "Clinical Precision for Legal Contexts",
+      "services": [
+        {
+          "title": "Hardship Waivers",
+          "description": "Detailed assessments focusing on the psychological impact of family separation."
+        },
+        {
+          "title": "VAWA Cases",
+          "description": "Documentation for victims of domestic violence and emotional abuse."
+        },
+        {
+          "title": "Asylum Claims",
+          "description": "Psychological evidence of trauma and fear related to persecution."
+        },
+        {
+          "title": "U-Visa Cases",
+          "description": "Evaluations for victims of crimes who have suffered mental or physical abuse."
+        }
+      ],
+      "legalSection": {
+        "title": "For Legal Professionals",
+        "points": [
+          "Comprehensive, court-ready reports that meet strict USCIS and legal thresholds.",
+          "Bilingual and culturally competent assessments ensuring diagnostic accuracy."
+        ]
+      },
+      "appointment": {
+        "headline": "Secure Your Appointment",
+        "tag": "Connect directly via WhatsApp",
+        "buttonText": "WhatsApp Inquiry",
+        "buttonUrl": "https://wa.me/3055550123"
+      }
+    },
+    "therapy": {
+      "seo": {
+        "title": "Therapy for Healing and Growth | Mayte De La Mata",
+        "description": "Compassionate, trauma-informed therapy to help you navigate life's challenges, heal deeply, and create meaningful change."
+      },
+      "hero": {
+        "tag": "In-person in Florida & Virtual Sessions",
+        "headline": "Therapy for\nHealing and Growth",
+        "subheadline": "Compassionate, trauma-informed therapy to help you navigate life's challenges, heal deeply, and create meaningful change.",
+        "image": "/portrait-1.jpg"
+      },
+      "intro": {
+        "title": "A Safe Space to Heal",
+        "description": "Therapy is a powerful step toward understanding yourself, healing past wounds, and building the life you deserve. You don't have to do it alone."
+      },
+      "services": [
+        {
+          "title": "A Safe, Supportive Space",
+          "description": "A non-judgmental space where you can feel seen, heard, and supported."
+        },
+        {
+          "title": "Deep Healing",
+          "description": "We work at the root of painful patterns, trauma, and emotional overwhelm."
+        },
+        {
+          "title": "Lasting Change",
+          "description": "Build emotional regulation, self-awareness, and healthier relationships."
+        },
+        {
+           "title": "You Are Not Alone",
+           "description": "Healing is possible. I'm here to walk with you every step of the way."
+        }
+      ],
+      "approach": {
+        "title": "My Approach",
+        "description": "I use a trauma-informed, holistic approach that honors your unique story. Together, we'll explore the patterns that keep you stuck and create tools to help you move forward with clarity, confidence, and self-compassion.",
+        "points": [
+            "Trauma-Informed Care",
+            "Attachment-Based",
+            "Nervous System Regulation",
+            "Strengths-Based & Holistic"
+        ],
+        "image": "/portrait-2.jpg"
+      },
+      "specialtiesTitle": "Specializing In",
+      "specialties": [
+        {
+          "title": "Anxiety & Overthinking",
+          "description": "Break free from worry, negative thoughts, and overwhelm."
+        },
+        {
+          "title": "Trauma & PTSD",
+          "description": "Heal from past experiences and feel safe in your body again."
+        },
+        {
+          "title": "Relationship Challenges",
+          "description": "Improve communication, set healthy boundaries, and build stronger connections."
+        },
+        {
+          "title": "Emotional Regulation",
+          "description": "Manage emotions, build resilience, and feel more in control."
+        }
+      ],
+      "credentialsTitle": "Credentials You Can Trust",
+      "credentials": [
+        "Licensed Clinical Social Worker (LCSW) in Florida",
+        "Years of Experience Supporting Individuals & Families",
+        "Bilingual Services (English & Spanish)",
+        "Compassionate, Evidence-Based, Results-Focused"
+      ],
+      "testimonial": {
+        "quote": "Mayte creates a space where you feel truly seen and understood. Her guidance has helped me heal in ways I never thought possible.",
+        "author": "CLIENT"
+      },
+      "cta": {
+        "tag": "Ready to Take the Next Step?",
+        "headline": "You deserve support. Let's begin your healing journey together.",
+        "buttonText": "Book a Session",
+        "buttonUrl": "https://wa.me/3055550123"
+      }
+    },
+    "coaching": {
+      "seo": {
+        "title": "Root to Elevate Coaching | Mayte De La Mata",
+        "description": "A transformative coaching experience for women ready to break free from old patterns, regulate their nervous system, and create a life aligned with who they truly are."
+      },
+      "hero": {
+        "tag": "Virtual Coaching for Women Ready for Change",
+        "headline": "Root to Elevate. Heal Deeply. Live Fully.",
+        "subheadline": "A transformative coaching experience for women ready to break free from old patterns, regulate their nervous system, and create a life aligned with who they truly are.",
+        "image": "/beige-blazer.jpg"
+      },
+      "servicesTitle": "The Root to Elevate Framework",
+      "services": [
+        {
+          "title": "ROOT",
+          "description": "Heal & Release. We uncover the root of what's been holding you back."
+        },
+        {
+          "title": "REGULATE",
+          "description": "Calm & Reset. We regulate your nervous system and emotions."
+        },
+        {
+          "title": "REBUILD",
+          "description": "Rewire & Renew. We rewire beliefs and create new, supportive patterns."
+        },
+        {
+           "title": "RISE",
+           "description": "Align & Empower. We build confidence, strength, and a new sense of self."
+        },
+        {
+           "title": "ELEVATE",
+           "description": "Live Fully. You step into your power and create a life you love."
+        }
+      ],
+      "quote": "You don't have to become someone new. You just have to remember who you are beneath the pain, the patterns, and the past.",
+      "cta": {
+        "tag": "You Are One Decision Away From a Different Life.",
+        "buttonText": "Book a Discovery Call",
+        "buttonUrl": "https://wa.me/3055550123"
+      }
+    },
+    "contact": {
+      "seo": {
+        "title": "Contact | Mayte De La Mata",
+        "description": "Get in touch for immigration evaluations, therapy sessions, or coaching."
+      },
+      "tag": "Direct Connection",
+      "headline": "Ready to Take the Next Step?",
+      "subheadline": "You deserve support. Let's begin your healing journey together.",
+      "whatsappBox": {
+        "tag": "Fastest Reply",
+        "headline": "Connect on WhatsApp",
+        "subheadline": "Message me directly for a prompt response."
+      },
+      "form": {
+        "headline": "Send an Email"
+      }
+    }
+  },
+  "global": {
+    "brandName": "Delamata Wellness",
+    "email": "hello@maytedelamata.com",
+    "phone": "+1 (305) 555-0123",
+    "whatsapp": "https://wa.me/3055550123",
+    "location": "Florida (In-Person) & Virtual Sessions",
+    "header": {
+      "evaluationsLabel": "Immigration Evaluations",
+      "therapyLabel": "Therapy",
+      "coachingLabel": "Coaching",
+      "contactLabel": "Contact"
+    },
+    "footer": {
+      "evaluationsLabel": "Immigration Evaluations",
+      "therapyLabel": "Therapy",
+      "coachingLabel": "Coaching",
+      "contactLabel": "Contact"
+    },
+    "social": {
+      "linkedIn": "#",
+      "instagram": "#"
+    }
+  },
+  "leads": []
+}

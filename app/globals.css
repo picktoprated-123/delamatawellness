@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-luxury-beige: #F5EFE7;
+  --color-luxury-navy: #0A1A2F;
+  --color-luxury-gold: #D4AF37;
+  --color-luxury-wine: #4B1E2F;
+}
+
+@layer base {
+  body {
+    @apply bg-luxury-beige text-luxury-navy antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
